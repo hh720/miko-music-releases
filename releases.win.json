@@ -1,8 +1,8 @@
 {
   "product": "MiKo Music",
-  "version": "1.3.0",
-  "minimumVersion": "1.3.0",
-  "latestVersion": "1.3.0",
+  "version": "1.2.0",
+  "minimumVersion": "1.2.0",
+  "latestVersion": "1.2.0",
   "forceUpdate": true,
   "killSwitch": false,
   "message": "MiKo Music 已发布新版本，当前版本已停止服务，请更新后继续使用。",
@@ -13,12 +13,12 @@
     "releases.win.json",
     "version.json",
     "latest.yml",
-    "MiKo Music Setup 1.3.0.exe",
+    "MiKo Music Setup 1.2.0.exe",
     "MiKo-Music-Setup.exe",
-    "MiKo Music Setup 1.3.0.exe.blockmap",
-    "MiKo Music-1.3.0-win.zip",
+    "MiKo Music Setup 1.2.0.exe.blockmap",
+    "MiKo Music-1.2.0-win.zip",
     "assets.win.json",
     "RELEASES"
   ],
-  "publishedAt": "2026-12-25T06:47:06.893Z"
+  "publishedAt": "2026-12-20T08:59:20.582Z"
 }
